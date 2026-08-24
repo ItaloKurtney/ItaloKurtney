@@ -13,7 +13,7 @@
 
 ## 🚀 Sobre mim
 
-- 🎓 Estudante buscando minha primeira experiência de trabalho na área de desenvolvimento de sistemas
+- 🎓 Estudante buscando primeira experiência de trabalho na área de desenvolvimento de sistemas
 - 💻 Venho evoluindo em Front-end (HTML, CSS, JavaScript, TypeScript, React) e Back-end (PHP, C#)
 - 🗄️ Trabalhando com banco de dados MySQL
 - 📌 Status: Aberto a oportunidades como Desenvolvedor
@@ -30,10 +30,4 @@
 
 - 🛒 [Loja-Virtual-TCC](https://github.com/ItaloKurtney/Loja-Virtual-TCC) — E-commerce com integração a banco de dados, desenvolvido em HTML, CSS, JS e PHP.
 
-## 📊 Linguagens mais usadas
 
-<div align="center">
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ItaloKurtney&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
