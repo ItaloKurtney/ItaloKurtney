@@ -33,10 +33,6 @@ Em busca da primeira oportunidade na área de desenvolvimento de sistemas, com f
 **Análise e Desenvolvimento de Sistemas** — UNIP Swift, Campinas/SP
 `FEV 2023 – DEZ 2024` · Concluído
 
-## 💼 Experiência
-
-**Técnico Residente JR** — Selbetti · `Atual`
-UH Madre Theodora, UA Madre Theodora e Instituto RADIUM
 
 ## 📌 Projetos em Destaque
 
