@@ -2,7 +2,7 @@
 
 # Olá, Italo Kurtney aqui! 👋
 
-### Estudante de Ciência da Computação | Desenvolvedor
+### Estudante | Desenvolvedor
 
 📍 Campinas, SP, Brasil
 🔍 Em busca da minha primeira oportunidade na área de desenvolvimento de sistemas!
